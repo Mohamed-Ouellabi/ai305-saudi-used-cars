@@ -12,7 +12,7 @@ Kaggle `turkibintalib/saudi-arabia-used-cars-dataset`.
 | Mohammed Jalal | 4412178 | Task 2 (price regression) |
 | Anas Abdulkader | 4410171 | Task 3 (classification) |
 
-Lab instructor: Dr. Firas
+Lab instructor: Dr. Feras
 
 | Task | What it does | Where |
 |---|---|---|
