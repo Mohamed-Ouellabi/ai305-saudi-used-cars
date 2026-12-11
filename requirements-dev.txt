@@ -1,0 +1,9 @@
+# Extra packages to run the notebooks (Tasks 1-3) and the API test script
+-r requirements.txt
+matplotlib==3.11.2
+seaborn==0.13.2
+kagglehub==1.0.3
+jupyter
+nbconvert==7.17.2
+ipykernel==7.4.0
+requests==2.34.2

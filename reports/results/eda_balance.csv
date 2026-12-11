@@ -1,0 +1,11 @@
+feature,n_classes,majority class,minority class,imbalance ratio (max/min)
+Make,65,Toyota (25.1%),Buick (0.01%),2074.0
+Type,435,Land Cruiser (4.5%),Carry (0.01%),374.0
+Origin,3,Saudi (74.6%),Gulf Arabic (12.56%),5.9
+Color,15,White (43.3%),Orange (0.12%),357.4
+Options,3,Full (39.7%),Semi Full (27.68%),1.4
+Fuel_Type,3,Gas (97.6%),Hybrid (0.29%),335.5
+Gear_Type,2,Automatic (86.5%),Manual (13.52%),6.4
+Condition,1,Used (100.0%),Used (100.00%),1.0
+Region,27,Riyadh (40.2%),Sabya (0.07%),552.0
+Negotiable,2,False (68.5%),True (31.47%),2.2

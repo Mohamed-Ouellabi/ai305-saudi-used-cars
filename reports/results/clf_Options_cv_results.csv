@@ -1,0 +1,6 @@
+model,best params,CV macro F1,CV accuracy,train macro F1 (CV folds),time (s)
+Logistic Regression,"{'C': 1, 'min_frequency': 20}",0.5313744534597713,0.5405801776048997,0.5490807928566411,11
+Decision Tree,"{'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 10}",0.506538713758168,0.5156409100392573,0.6346039874665091,9
+Random Forest,"{'max_depth': 20, 'max_features': 'sqrt', 'min_samples_leaf': 2}",0.5523970261020226,0.5591680196070439,0.7000660276104553,91
+SVM,"{'C': 1, 'gamma': 'scale', 'min_frequency': 5}",0.5413786935054946,0.5489443467875958,0.6165467982661457,365
+MLP,"{'alpha': 1.0, 'hidden_layer_sizes': (128, 64), 'min_frequency': 20}",0.5502985204654245,0.5628845088526667,0.5984405695675262,65

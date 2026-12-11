@@ -1,0 +1,6 @@
+model,best params,CV RMSE,CV MAE,CV R2,train R2 (CV folds),time (s)
+Linear Regression,"{'min_frequency': 3, 'target': 'log(Price)'}",35360.02125795055,16059.680497708623,0.7735135747748997,0.8272370871303242,2
+Decision Tree,"{'max_depth': 16, 'min_samples_leaf': 1, 'min_frequency': 3, 'target': 'Price'}",41989.387884966534,20551.57783782377,0.682154671863238,0.9612144144116662,12
+Random Forest,"{'max_features': 0.6, 'min_samples_leaf': 1, 'min_frequency': 3, 'target': 'Price'}",33926.2667881618,15364.907439390492,0.7951901533168065,0.9716767652781698,238
+SVR,"{'C': 30, 'epsilon': 0.05, 'gamma': 0.03, 'min_frequency': 3, 'target': 'log(Price)'}",26784.202360164134,11848.610653500557,0.8692415105835224,0.9516725552226752,272
+MLP,"{'alpha': 0.001, 'hidden_layer_sizes': (64,), 'min_frequency': 3, 'target': 'log(Price)'}",28438.97852924952,12880.328950434652,0.8488697879512801,0.9098636356937538,144

@@ -1,0 +1,12 @@
+feature,kind,measure,value,strength (0-1)
+Type,categorical,eta (corr. ratio),0.7431610817103735,0.7431610817103735
+Make,categorical,eta (corr. ratio),0.5276628263996518,0.5276628263996518
+Year,numerical,Spearman rho,0.4736741466880833,0.4736741466880833
+Engine_Size,numerical,Spearman rho,0.4542944272050793,0.4542944272050793
+Mileage,numerical,Spearman rho,-0.4417650547331299,0.4417650547331299
+Options,categorical,eta (corr. ratio),0.3453714015865371,0.3453714015865371
+Origin,categorical,eta (corr. ratio),0.18705694582311336,0.18705694582311336
+Gear_Type,categorical,eta (corr. ratio),0.1812722727382984,0.1812722727382984
+Region,categorical,eta (corr. ratio),0.1802954385391501,0.1802954385391501
+Color,categorical,eta (corr. ratio),0.17760263184459565,0.17760263184459565
+Fuel_Type,categorical,eta (corr. ratio),0.06763431791265302,0.06763431791265302

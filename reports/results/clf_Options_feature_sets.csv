@@ -1,0 +1,6 @@
+top-k features,features,CV macro F1,CV accuracy
+3,"Type, Make, Engine_Size",0.5277338181217748,0.5360890950207797
+5,"Type, Make, Engine_Size, Price, Year",0.5562595461585593,0.5684603818289516
+7,"Type, Make, Engine_Size, Price, Year, Origin, Mileage",0.5573796523517884,0.5714029971726143
+9,"Type, Make, Engine_Size, Price, Year, Origin, Mileage, Region, Color",0.5513622216332208,0.5666023170652745
+11,"Type, Make, Engine_Size, Price, Year, Origin, Mileage, Region, Color, Gear_Type, Fuel_Type",0.5646689724940429,0.5789941317959774

@@ -1,0 +1,31 @@
+[2026-12-03 21:12:12 +0300] [13544] [INFO] Starting gunicorn 27.0.1
+[2026-12-03 21:12:12 +0300] [13544] [INFO] Listening at: http://127.0.0.1:5000 (13544)
+[2026-12-03 21:12:12 +0300] [13544] [INFO] Using worker: sync
+[2026-12-03 21:12:12 +0300] [13546] [INFO] Booting worker with pid: 13546
+[2026-12-03 21:12:12 +0300] [13547] [INFO] Booting worker with pid: 13547
+[2026-12-03 21:12:12 +0300] [13544] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-03 21:12:12,800 [INFO] car-api: Loaded SVR (Price (SAR)) from best_regression_model.joblib
+2026-12-03 21:12:12,811 [INFO] car-api: Loaded SVR (Price (SAR)) from best_regression_model.joblib
+2026-12-03 21:12:12,949 [INFO] car-api: Loaded Random Forest (Gear_Type) from best_classifier_gear_type.joblib
+2026-12-03 21:12:12,955 [INFO] car-api: Loaded Random Forest (Gear_Type) from best_classifier_gear_type.joblib
+2026-12-03 21:12:13,019 [INFO] car-api: Loaded Random Forest (Options) from best_classifier_options.joblib
+2026-12-03 21:12:13,036 [INFO] car-api: Loaded Random Forest (Options) from best_classifier_options.joblib
+127.0.0.1 - - [03/Dec/2026:21:12:18 +0300] "GET / HTTP/1.1" 200 1014 "-" "python-requests/2.34.2"
+2026-12-03 21:12:18,107 [INFO] car-api: /predict/price | 1 car(s) | [63400] | 21.5 ms
+127.0.0.1 - - [03/Dec/2026:21:12:18 +0300] "POST /predict/price HTTP/1.1" 200 76 "-" "python-requests/2.34.2"
+2026-12-03 21:12:18,114 [INFO] car-api: /predict/price | 3 car(s) | [255700, 41400, 38400] | 5.8 ms
+127.0.0.1 - - [03/Dec/2026:21:12:18 +0300] "POST /predict/price HTTP/1.1" 200 174 "-" "python-requests/2.34.2"
+2026-12-03 21:12:18,188 [INFO] car-api: /predict/class | target=Gear_Type | 2 car(s) | ['Manual', 'Automatic'] | 72.8 ms
+127.0.0.1 - - [03/Dec/2026:21:12:18 +0300] "POST /predict/class HTTP/1.1" 200 244 "-" "python-requests/2.34.2"
+2026-12-03 21:12:18,281 [INFO] car-api: /predict/class | target=Options | 2 car(s) | ['Full', 'Standard'] | 88.9 ms
+127.0.0.1 - - [03/Dec/2026:21:12:18 +0300] "POST /predict/class HTTP/1.1" 200 269 "-" "python-requests/2.34.2"
+2026-12-03 21:12:18,283 [WARNING] car-api: 400 Bad request: car 0: 'Year' must be a number, got 'two thousand'
+127.0.0.1 - - [03/Dec/2026:21:12:18 +0300] "POST /predict/price HTTP/1.1" 400 63 "-" "python-requests/2.34.2"
+2026-12-03 21:12:18,284 [WARNING] car-api: 400 Bad request: 'target' must be one of ['Gear_Type', 'Options'], got 'Color'
+127.0.0.1 - - [03/Dec/2026:21:12:18 +0300] "POST /predict/class HTTP/1.1" 400 74 "-" "python-requests/2.34.2"
+[2026-12-03 21:12:19 +0300] [13544] [INFO] Handling signal: term
+[2026-12-03 21:12:19 +0300] [13547] [INFO] Worker exiting (pid: 13547)
+[2026-12-03 21:12:19 +0300] [13546] [INFO] Worker exiting (pid: 13546)
+[2026-12-03 21:12:19 +0300] [13544] [INFO] Worker (pid:13546) was sent SIGTERM!
+[2026-12-03 21:12:19 +0300] [13544] [INFO] Worker (pid:13547) was sent SIGTERM!
+[2026-12-03 21:12:19 +0300] [13544] [INFO] Shutting down: Master

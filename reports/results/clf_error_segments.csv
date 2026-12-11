@@ -1,0 +1,11 @@
+,n,error rate
+Gear_Type | model frequency: rare (<10 ads),223,0.08520179372197309
+Gear_Type | model frequency: medium (10-49),447,0.042505592841163314
+Gear_Type | model frequency: common (50+),951,0.050473186119873815
+Gear_Type | price shown: no price,512,0.072265625
+Gear_Type | price shown: price shown,1109,0.04418394950405771
+Options | model frequency: rare (<10 ads),240,0.3958333333333333
+Options | model frequency: medium (10-49),395,0.43037974683544306
+Options | model frequency: common (50+),979,0.4351378958120531
+Options | price shown: no price,525,0.49333333333333335
+Options | price shown: price shown,1089,0.39669421487603307

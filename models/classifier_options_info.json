@@ -1,0 +1,102 @@
+{
+  "task": "classification",
+  "target": "Options",
+  "model_name": "Random Forest",
+  "classes": [
+    "Standard",
+    "Semi Full",
+    "Full"
+  ],
+  "file": "best_classifier_options.joblib",
+  "features": [
+    "Type",
+    "Make",
+    "Engine_Size",
+    "Price",
+    "Year"
+  ],
+  "numeric_features": [
+    "Engine_Size",
+    "Price",
+    "Year"
+  ],
+  "categorical_features": [
+    "Type",
+    "Make"
+  ],
+  "best_params": {
+    "model__max_depth": "20",
+    "model__max_features": "sqrt",
+    "model__min_samples_leaf": "2"
+  },
+  "test_metrics": {
+    "Accuracy": 0.5718711276332095,
+    "Precision_macro": 0.5704638867472546,
+    "Recall_macro": 0.5652839630071017,
+    "F1_macro": 0.5661065371729858,
+    "F1_weighted": 0.5766799563856487
+  },
+  "known_values": {
+    "Make": [
+      "Aston Martin",
+      "Audi",
+      "BMW",
+      "BYD",
+      "Bentley",
+      "Buick",
+      "Cadillac",
+      "Changan",
+      "Chery",
+      "Chevrolet",
+      "Chrysler",
+      "Classic",
+      "Daihatsu",
+      "Dodge",
+      "FAW",
+      "Ferrari",
+      "Fiat",
+      "Ford",
+      "GAC",
+      "GMC",
+      "Geely",
+      "Genesis",
+      "Great Wall",
+      "HAVAL",
+      "Honda",
+      "Hummer",
+      "Hyundai",
+      "INFINITI",
+      "Isuzu",
+      "JAC",
+      "Jaguar",
+      "Jeep",
+      "Kia",
+      "Land Rover",
+      "Lexus",
+      "Lincoln",
+      "MAN",
+      "MG",
+      "MINI",
+      "Maserati",
+      "Mazda",
+      "Mercedes",
+      "Mercury",
+      "Mitsubishi",
+      "Nissan",
+      "Other",
+      "Peugeot",
+      "Porsche",
+      "Renault",
+      "Rolls-Royce",
+      "SsangYong",
+      "Suzuki",
+      "Tata",
+      "Toyota",
+      "Victory Auto",
+      "Volkswagen",
+      "Volvo",
+      "Zhengzhou",
+      "\u0160koda"
+    ]
+  }
+}

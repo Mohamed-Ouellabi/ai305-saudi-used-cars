@@ -1,0 +1,170 @@
+
+>>> GET /  ->  HTTP 200
+response: {
+  "routes": {
+    "POST /predict/class": {
+      "Gear_Type": {
+        "classes": [
+          "Automatic",
+          "Manual"
+        ],
+        "inputs": [
+          "Type",
+          "Make",
+          "Engine_Size",
+          "Price",
+          "Year",
+          "Color",
+          "Mileage",
+          "Region",
+          "Fuel_Type",
+          "Options",
+          "Origin"
+        ],
+        "model": "Random Forest",
+        "test_metrics": {
+          "Accuracy": 0.9469463294262801,
+          "F1_macro": 0.8902674399566756,
+          "F1_weighted": 0.9477247519426008,
+          "Precision_macro": 0.879313773481001,
+          "Recall_macro": 0.9022532606579716
+        }
+      },
+      "Options": {
+        "classes": [
+          "Standard",
+          "Semi Full",
+          "Full"
+        ],
+        "inputs": [
+          "Type",
+          "Make",
+          "Engine_Size",
+          "Price",
+          "Year"
+        ],
+        "model": "Random Forest",
+        "test_metrics": {
+          "Accuracy": 0.5718711276332095,
+          "F1_macro": 0.5661065371729858,
+          "F1_weighted": 0.5766799563856487,
+          "Precision_macro": 0.5704638867472546,
+          "Recall_macro": 0.5652839630071017
+        }
+      }
+    },
+    "POST /predict/price": {
+      "inputs": [
+        "Make",
+        "Type",
+        "Year",
+        "Engine_Size",
+        "Mileage",
+        "Options"
+      ],
+      "model": "SVR",
+      "test_metrics": {
+        "MAE": 12530.230696843191,
+        "MAPE_%": 16.84402546736742,
+        "MSE": 1096434643.742678,
+        "R2": 0.825895913765621,
+        "RMSE": 33112.45451099447
+      }
+    }
+  },
+  "service": "AI305 Saudi used cars – prediction API"
+}
+
+>>> POST /predict/price  ->  HTTP 200
+request : {"Make": "Toyota", "Type": "Camry", "Year": 2018, "Origin": "Saudi", "Color": "White", "Options": "Semi Full", "Engine_Size": 2.5, "Fuel_Type": "Gas", "Gear_Type": "Automatic", "Mileage": 120000, "Region": "Riyadh", "Price": 62000}
+response: {
+  "model": "SVR",
+  "predictions": [
+    {
+      "predicted_price_sar": 63400
+    }
+  ],
+  "warnings": []
+}
+
+>>> POST /predict/price  ->  HTTP 200
+request : {"cars": [{"Make": "Toyota", "Type": "Land Cruiser", "Year": 2020, "Origin": "Saudi", "Color": "Black", "Options": "Full", "Engine_Size": 4.6, "Fuel_Type": "Gas", "Gear_Type": "Automatic", "Mileage": 45000, "Region": "Jeddah", "Price": 290000}, {"Make": "Toyota", "Type": "Hilux", "Year": 2012, "Orig
+response: {
+  "model": "SVR",
+  "predictions": [
+    {
+      "predicted_price_sar": 255700
+    },
+    {
+      "predicted_price_sar": 41400
+    },
+    {
+      "predicted_price_sar": 38400
+    }
+  ],
+  "warnings": [
+    "car 2: 'Options' missing -> imputed"
+  ]
+}
+
+>>> POST /predict/class  ->  HTTP 200
+request : {"target": "Gear_Type", "cars": [{"Make": "Toyota", "Type": "Hilux", "Year": 2012, "Origin": "Saudi", "Color": "White", "Options": "Standard", "Engine_Size": 2.7, "Fuel_Type": "Gas", "Mileage": 310000, "Region": "Qassim", "Price": 38000}, {"Make": "Toyota", "Type": "Camry", "Year": 2018, "Origin": "
+response: {
+  "model": "Random Forest",
+  "predictions": [
+    {
+      "predicted_Gear_Type": "Manual",
+      "probabilities": {
+        "Automatic": 0.0,
+        "Manual": 1.0
+      }
+    },
+    {
+      "predicted_Gear_Type": "Automatic",
+      "probabilities": {
+        "Automatic": 0.997,
+        "Manual": 0.003
+      }
+    }
+  ],
+  "target": "Gear_Type",
+  "warnings": []
+}
+
+>>> POST /predict/class  ->  HTTP 200
+request : {"target": "Options", "cars": [{"Make": "Toyota", "Type": "Land Cruiser", "Year": 2020, "Origin": "Saudi", "Color": "Black", "Options": "Full", "Engine_Size": 4.6, "Fuel_Type": "Gas", "Gear_Type": "Automatic", "Mileage": 45000, "Region": "Jeddah", "Price": 290000}, {"Make": "Hyundai", "Type": "Accen
+response: {
+  "model": "Random Forest",
+  "predictions": [
+    {
+      "predicted_Options": "Full",
+      "probabilities": {
+        "Full": 0.761,
+        "Semi Full": 0.184,
+        "Standard": 0.055
+      }
+    },
+    {
+      "predicted_Options": "Standard",
+      "probabilities": {
+        "Full": 0.138,
+        "Semi Full": 0.168,
+        "Standard": 0.694
+      }
+    }
+  ],
+  "target": "Options",
+  "warnings": []
+}
+
+>>> POST /predict/price  ->  HTTP 400
+request : {"Make": "Toyota", "Year": "two thousand"}
+response: {
+  "error": "car 0: 'Year' must be a number, got 'two thousand'"
+}
+
+>>> POST /predict/class  ->  HTTP 400
+request : {"target": "Color", "Make": "Toyota"}
+response: {
+  "error": "'target' must be one of ['Gear_Type', 'Options'], got 'Color'"
+}
